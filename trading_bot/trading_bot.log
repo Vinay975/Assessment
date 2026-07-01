@@ -1,0 +1,49 @@
+2026-07-01 12:16:19 | ERROR    | trading_bot | Validation error: Price is required for LIMIT orders.
+2026-07-01 12:19:11 | INFO     | trading_bot | Placing MARKET order | symbol=BTCUSDT side=BUY qty=0.001
+2026-07-01 12:19:11 | DEBUG    | trading_bot | GET https://api.coingecko.com/api/v3/simple/price | params: {'ids': 'bitcoin', 'vs_currencies': 'usd'}
+2026-07-01 12:19:12 | DEBUG    | trading_bot | Response [200]: {"bitcoin":{"usd":58558}}
+2026-07-01 12:19:12 | INFO     | trading_bot | Live price fetched | symbol=BTCUSDT price=$58558
+2026-07-01 12:19:12 | DEBUG    | trading_bot | Simulated order response: {'orderId': '3C2C4301CF614209', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 58558.0, 'totalValue': 58.56, 'timestamp': 1782888552166}
+2026-07-01 12:19:12 | INFO     | trading_bot | MARKET order filled | orderId=3C2C4301CF614209 price=$58558.0 totalValue=$58.56
+2026-07-01 12:19:20 | INFO     | trading_bot | Placing LIMIT order | symbol=ETHUSDT side=SELL qty=1.0 price=4000.0
+2026-07-01 12:19:20 | DEBUG    | trading_bot | GET https://api.coingecko.com/api/v3/simple/price | params: {'ids': 'ethereum', 'vs_currencies': 'usd'}
+2026-07-01 12:19:21 | DEBUG    | trading_bot | Response [200]: {"ethereum":{"usd":1572.2}}
+2026-07-01 12:19:21 | INFO     | trading_bot | Live price fetched | symbol=ETHUSDT price=$1572.2
+2026-07-01 12:19:21 | DEBUG    | trading_bot | Simulated order response: {'orderId': '64D6CA00B5544091', 'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'executedQty': 1.0, 'avgPrice': 4000.0, 'totalValue': 4000.0, 'timestamp': 1782888561496}
+2026-07-01 12:19:21 | INFO     | trading_bot | LIMIT order queued (waiting for price) | orderId=64D6CA00B5544091 limitPrice=$4000.0 livePrice=$1572.2
+2026-07-01 12:21:06 | INFO     | trading_bot | Placing MARKET order | symbol=BTCUSDT side=BUY qty=0.001
+2026-07-01 12:21:06 | DEBUG    | trading_bot | GET https://api.coingecko.com/api/v3/simple/price | params: {'ids': 'bitcoin', 'vs_currencies': 'usd'}
+2026-07-01 12:21:06 | DEBUG    | trading_bot | Response [200]: {"bitcoin":{"usd":58598}}
+2026-07-01 12:21:06 | INFO     | trading_bot | Live price fetched | symbol=BTCUSDT price=$58598
+2026-07-01 12:21:06 | DEBUG    | trading_bot | Simulated order response: {'orderId': '1CDFD0C51D7B4A71', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 58598.0, 'totalValue': 58.6, 'timestamp': 1782888666562}
+2026-07-01 12:21:06 | INFO     | trading_bot | MARKET order filled | orderId=1CDFD0C51D7B4A71 price=$58598.0 totalValue=$58.6
+2026-07-01 12:21:14 | INFO     | trading_bot | Placing LIMIT order | symbol=ETHUSDT side=BUY qty=0.5 price=3000.0
+2026-07-01 12:21:14 | DEBUG    | trading_bot | GET https://api.coingecko.com/api/v3/simple/price | params: {'ids': 'ethereum', 'vs_currencies': 'usd'}
+2026-07-01 12:21:14 | DEBUG    | trading_bot | Response [200]: {"ethereum":{"usd":1572.46}}
+2026-07-01 12:21:14 | INFO     | trading_bot | Live price fetched | symbol=ETHUSDT price=$1572.46
+2026-07-01 12:21:14 | DEBUG    | trading_bot | Simulated order response: {'orderId': '2A1329492EB847C4', 'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'LIMIT', 'status': 'FILLED', 'executedQty': 0.5, 'avgPrice': 3000.0, 'totalValue': 1500.0, 'timestamp': 1782888674418}
+2026-07-01 12:21:14 | INFO     | trading_bot | LIMIT order filled | orderId=2A1329492EB847C4 price=$3000.0 totalValue=$1500.0
+2026-07-01 12:23:32 | INFO     | trading_bot | Placing MARKET order | symbol=BTCUSDT side=BUY qty=0.001
+2026-07-01 12:23:32 | DEBUG    | trading_bot | GET https://api.coingecko.com/api/v3/simple/price | params: {'ids': 'bitcoin', 'vs_currencies': 'usd'}
+2026-07-01 12:23:33 | DEBUG    | trading_bot | Response [200]: {"bitcoin":{"usd":58632}}
+2026-07-01 12:23:33 | INFO     | trading_bot | Live price fetched | symbol=BTCUSDT price=$58632
+2026-07-01 12:23:33 | DEBUG    | trading_bot | Simulated order response: {'orderId': '1C0FB05B95FB4623', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 58632.0, 'totalValue': 58.63, 'timestamp': 1782888813345}
+2026-07-01 12:23:33 | INFO     | trading_bot | MARKET order filled | orderId=1C0FB05B95FB4623 price=$58632.0 totalValue=$58.63
+2026-07-01 12:23:33 | INFO     | trading_bot | Placing LIMIT order | symbol=ETHUSDT side=SELL qty=1.0 price=4000.0
+2026-07-01 12:23:33 | DEBUG    | trading_bot | GET https://api.coingecko.com/api/v3/simple/price | params: {'ids': 'ethereum', 'vs_currencies': 'usd'}
+2026-07-01 12:23:35 | DEBUG    | trading_bot | Response [200]: {"ethereum":{"usd":1574.29}}
+2026-07-01 12:23:35 | INFO     | trading_bot | Live price fetched | symbol=ETHUSDT price=$1574.29
+2026-07-01 12:23:35 | DEBUG    | trading_bot | Simulated order response: {'orderId': '2E16C632A1AB4FA3', 'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'executedQty': 1.0, 'avgPrice': 4000.0, 'totalValue': 4000.0, 'timestamp': 1782888815115}
+2026-07-01 12:23:35 | INFO     | trading_bot | LIMIT order queued (waiting for price) | orderId=2E16C632A1AB4FA3 limitPrice=$4000.0 livePrice=$1574.29
+2026-07-01 12:23:35 | INFO     | trading_bot | Placing LIMIT order | symbol=SOLUSDT side=BUY qty=5.0 price=100.0
+2026-07-01 12:23:35 | DEBUG    | trading_bot | GET https://api.coingecko.com/api/v3/simple/price | params: {'ids': 'solana', 'vs_currencies': 'usd'}
+2026-07-01 12:23:38 | DEBUG    | trading_bot | Response [200]: {"solana":{"usd":74.05}}
+2026-07-01 12:23:38 | INFO     | trading_bot | Live price fetched | symbol=SOLUSDT price=$74.05
+2026-07-01 12:23:38 | DEBUG    | trading_bot | Simulated order response: {'orderId': 'B3B4748B00E0474B', 'symbol': 'SOLUSDT', 'side': 'BUY', 'type': 'LIMIT', 'status': 'FILLED', 'executedQty': 5.0, 'avgPrice': 100.0, 'totalValue': 500.0, 'timestamp': 1782888818983}
+2026-07-01 12:23:38 | INFO     | trading_bot | LIMIT order filled | orderId=B3B4748B00E0474B price=$100.0 totalValue=$500.0
+2026-07-01 12:23:39 | INFO     | trading_bot | Placing STOP-LIMIT order | symbol=BTCUSDT side=SELL qty=0.002 price=55000.0 stopPrice=56000.0
+2026-07-01 12:23:39 | DEBUG    | trading_bot | GET https://api.coingecko.com/api/v3/simple/price | params: {'ids': 'bitcoin', 'vs_currencies': 'usd'}
+2026-07-01 12:23:40 | DEBUG    | trading_bot | Response [200]: {"bitcoin":{"usd":58632}}
+2026-07-01 12:23:40 | INFO     | trading_bot | Live price fetched | symbol=BTCUSDT price=$58632
+2026-07-01 12:23:40 | DEBUG    | trading_bot | Simulated order response: {'orderId': 'A65EC8E39E394894', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'status': 'NEW', 'executedQty': 0.002, 'avgPrice': 55000.0, 'totalValue': 110.0, 'timestamp': 1782888820038}
+2026-07-01 12:23:40 | INFO     | trading_bot | STOP-LIMIT order queued | orderId=A65EC8E39E394894 stopPrice=$56000.0 livePrice=$58632.0
